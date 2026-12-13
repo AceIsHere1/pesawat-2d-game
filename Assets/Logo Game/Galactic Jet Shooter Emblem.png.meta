@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 839d8e1749d68f243a570faacf510477
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4529935442207375630
+    second: Galactic Jet Shooter Emblem_0
+  - first:
+      213: 4159249942935033806
+    second: Galactic Jet Shooter Emblem_1
+  - first:
+      213: -3872359935195057618
+    second: Galactic Jet Shooter Emblem_2
+  - first:
+      213: 6389623802135815667
+    second: Galactic Jet Shooter Emblem_3
+  - first:
+      213: -5201330295973457389
+    second: Galactic Jet Shooter Emblem_4
+  - first:
+      213: 4288364380269258545
+    second: Galactic Jet Shooter Emblem_5
+  - first:
+      213: 5543527496148298522
+    second: Galactic Jet Shooter Emblem_6
+  - first:
+      213: -521700978233592574
+    second: Galactic Jet Shooter Emblem_7
+  - first:
+      213: 7122627418024945150
+    second: Galactic Jet Shooter Emblem_8
+  - first:
+      213: -8302106753072746325
+    second: Galactic Jet Shooter Emblem_9
+  - first:
+      213: 4569261177429612477
+    second: Galactic Jet Shooter Emblem_10
+  - first:
+      213: -7116043481008923469
+    second: Galactic Jet Shooter Emblem_11
+  - first:
+      213: -6372398902621844502
+    second: Galactic Jet Shooter Emblem_12
+  - first:
+      213: -8282800207201444145
+    second: Galactic Jet Shooter Emblem_13
+  - first:
+      213: 1882782170828232537
+    second: Galactic Jet Shooter Emblem_14
+  - first:
+      213: 4440755872411033370
+    second: Galactic Jet Shooter Emblem_15
+  - first:
+      213: -2745505963955505049
+    second: Galactic Jet Shooter Emblem_16
+  - first:
+      213: -5005390004475466735
+    second: Galactic Jet Shooter Emblem_17
+  - first:
+      213: 322218258774087766
+    second: Galactic Jet Shooter Emblem_18
+  - first:
+      213: 1296379385555871139
+    second: Galactic Jet Shooter Emblem_19
+  - first:
+      213: 6579738778808414556
+    second: Galactic Jet Shooter Emblem_20
+  - first:
+      213: -8916103641908244366
+    second: Galactic Jet Shooter Emblem_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 33
+        width: 1235
+        height: 1202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fef6c747bf6221c0800000000000000
+      internalID: -4529935442207375630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_1
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 1213
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7d4b459cf98b930800000000000000
+      internalID: 4159249942935033806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 311
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e227e34d72d924ac0800000000000000
+      internalID: -3872359935195057618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_3
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 92
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5afae8ef08ca850800000000000000
+      internalID: 6389623802135815667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_4
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 97
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312560557a921d7b0800000000000000
+      internalID: -5201330295973457389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_5
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 97
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1372361eea4538b30800000000000000
+      internalID: 4288364380269258545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_6
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 84
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ba78a03e09eec40800000000000000
+      internalID: 5543527496148298522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_7
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 95
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205b96179bb82c8f0800000000000000
+      internalID: -521700978233592574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_8
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 61
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5a5de36e7a8d260800000000000000
+      internalID: 7122627418024945150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_9
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 81
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba03abff4edf8cc80800000000000000
+      internalID: -8302106753072746325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_10
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 81
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7dca6f4d6496f30800000000000000
+      internalID: 4569261177429612477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_11
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 81
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc9a3c082cbe3d90800000000000000
+      internalID: -7116043481008923469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_12
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 71
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebc222e5f0b097a0800000000000000
+      internalID: -6372398902621844502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_13
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 71
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fced93088159d0d80800000000000000
+      internalID: -8282800207201444145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_14
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 49
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957d7a1b86cf02a10800000000000000
+      internalID: 1882782170828232537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_15
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 49
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f1a4510fbb0ad30800000000000000
+      internalID: 4440755872411033370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_16
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 63
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76837b14fd006e9d0800000000000000
+      internalID: -2745505963955505049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 47
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ce2f48f48498ab0800000000000000
+      internalID: -5005390004475466735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_18
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 53
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658df569ccfb87400800000000000000
+      internalID: 322218258774087766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_19
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 35
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a56232ce2aadf110800000000000000
+      internalID: 1296379385555871139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_20
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 33
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51fcb1fe8def4b50800000000000000
+      internalID: 6579738778808414556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Galactic Jet Shooter Emblem_21
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 43
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2701e7b2af2a34480800000000000000
+      internalID: -8916103641908244366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Galactic Jet Shooter Emblem_0: -4529935442207375630
+      Galactic Jet Shooter Emblem_1: 4159249942935033806
+      Galactic Jet Shooter Emblem_10: 4569261177429612477
+      Galactic Jet Shooter Emblem_11: -7116043481008923469
+      Galactic Jet Shooter Emblem_12: -6372398902621844502
+      Galactic Jet Shooter Emblem_13: -8282800207201444145
+      Galactic Jet Shooter Emblem_14: 1882782170828232537
+      Galactic Jet Shooter Emblem_15: 4440755872411033370
+      Galactic Jet Shooter Emblem_16: -2745505963955505049
+      Galactic Jet Shooter Emblem_17: -5005390004475466735
+      Galactic Jet Shooter Emblem_18: 322218258774087766
+      Galactic Jet Shooter Emblem_19: 1296379385555871139
+      Galactic Jet Shooter Emblem_2: -3872359935195057618
+      Galactic Jet Shooter Emblem_20: 6579738778808414556
+      Galactic Jet Shooter Emblem_21: -8916103641908244366
+      Galactic Jet Shooter Emblem_3: 6389623802135815667
+      Galactic Jet Shooter Emblem_4: -5201330295973457389
+      Galactic Jet Shooter Emblem_5: 4288364380269258545
+      Galactic Jet Shooter Emblem_6: 5543527496148298522
+      Galactic Jet Shooter Emblem_7: -521700978233592574
+      Galactic Jet Shooter Emblem_8: 7122627418024945150
+      Galactic Jet Shooter Emblem_9: -8302106753072746325
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
